@@ -26,3 +26,13 @@ Most delivery and service apps have small text, complex menus, and confusing che
 2. Speak or pick a request as **Elder (Mary)** and tap **YES, SEND IT**.
 3. Switch to **Family (Sarah)** in the top bar and click **APPROVE**.
 4. Switch to **Helper (Alex)** and step through **ACCEPT TASK** → **CONFIRM DELIVERED**.
+## Contributing
+
+If you want to commit changes or improve this project, please follow these steps:
+
+1. **Fork** this repository.
+2. Create a new branch or make your edits in your fork.
+3. **Commit** your changes with a clear message describing what you updated.
+4. Open a **Pull Request** to this repository so I can review and merge it.
+   
+   
